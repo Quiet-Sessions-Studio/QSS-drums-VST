@@ -1,5 +1,3 @@
-# QSS-drums-VST
-
 # QSS Drums VST instrument
 
   Free drum VST plugin by Quiet Sessions Studio. Windows only.
