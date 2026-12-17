@@ -1,0 +1,25 @@
+﻿QSS DRUMS: FREE LICENCE
+
+Copyright (c) 2026 Quiet Sessions Studio, Poltava, Ukraine.
+
+1. The QSS Drums VST plugin is free. There is nothing to pay and nothing to register.
+
+2. You may install it on any number of your computers and use it in any music or audio work.
+
+You may use QSS Drums in commercial work, but you agree to state in the credits of the songs: "Drums recorded by Quiet Sessions Studio, Poltava, Ukraine".
+
+3. You may not:
+- sell, rent or redistribute the plugin or its sample library, alone or as part of another product;
+- extract the samples from the library file, or use them to make another sample library, sample pack or virtual instrument;
+- present QSS Drums or its sounds as your own product.
+To share it with someone, give them a link to https://quiet-sessions.com.ua
+
+4. QSS Drums is provided "as is", without warranty of any kind. The authors are not liable for any damage or loss from using it.
+
+5. Donations are voluntary. They support the studio and its future instruments. They buy nothing and change nothing in this licence.
+https://quiet-sessions.com.ua/donate
+
+THIRD-PARTY NOTICES
+Built with the JUCE framework (juce.com).
+VST is a registered trademark of Steinberg Media Technologies GmbH. The VST 3 SDK is used under the MIT licence.
+Fonts: Barlow Condensed (SIL Open Font License 1.1) and Permanent Marker (Apache License 2.0). Their licence texts are in the "licenses" folder.
